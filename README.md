@@ -24,6 +24,18 @@ Then open `http://localhost:8080`.
 
 ## Deploy to `nye.macgillivary.dev` on AWS
 
+### Option A — GitHub Actions (Automatic on push to `main`)
+
+The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) validates JavaScript syntax and runs `./deploy-aws.sh` automatically on pushes to `main` (or via manual **Actions → Deploy to nye.macgillivary.dev (AWS) → Run workflow**).
+
+In GitHub **Settings → Secrets and variables → Actions**, add **either**:
+- **Recommended (OIDC):** `AWS_ROLE_TO_ASSUME` — IAM role ARN trusting GitHub OIDC for `macg0165/ottawa-nye-2026`, **or**
+- **Access Keys:** `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`
+
+The IAM role/user needs permissions for CloudFormation, S3 (`nye.macgillivary.dev`), CloudFront, ACM (`us-east-1`), and Route 53 (`macgillivary.dev`).
+
+### Option B — Deploy Manually from Your Machine
+
 1. Make sure AWS CLI v2 is authenticated to the AWS account hosting the `macgillivary.dev` Route 53 zone.
 2. Run:
 
@@ -32,7 +44,7 @@ chmod +x deploy-aws.sh
 ./deploy-aws.sh
 ```
 
-This creates/updates:
+Both methods create/update:
 - Private S3 bucket `nye.macgillivary.dev` with CloudFront Origin Access Control (OAC)
 - DNS-validated ACM SSL certificate in `us-east-1`
 - CloudFront distribution with HTTP/3, HTTPS redirect, and custom `404.html`
