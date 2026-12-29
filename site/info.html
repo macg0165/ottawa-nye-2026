@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Night-Of Rules, Transit &amp; Weather — Ottawa NYE 2026</title>
+  <meta name="description" content="Ottawa New Year's Eve 2026 quick-reference playbook: weather forecast for Dec 31, Ontario 3 AM last-call rules, free OC Transpo & O-Train cutoffs, free parking, early-closing traps, itineraries, and action checklist." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to guide</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+            <path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2z"/>
+          </svg>
+        </span>
+        <div>
+          <div class="brand-title">Ottawa NYE<span class="hide-xs"> 2026</span></div>
+          <div class="brand-sub">Non-Club Field Guide · Thu Dec 31</div>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Venues<span class="hide-xs"> &amp; Map</span></span>
+        </a>
+        <a class="nav-link active" href="info.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span>Info<span class="hide-xs"> &amp; Weather</span></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <h1>Night-Of Playbook, Rules &amp; Weather</h1>
+        <p class="masthead-desc">
+          Everything you need on your phone for Thursday, December 31, 2026: Ottawa weather forecast, 3 AM last-call rules, free OC Transpo cutoffs, free garages, traps to avoid, and curated routes.
+        </p>
+      </div>
+      <div class="quick-facts-strip">
+        <a class="quick-fact" href="index.html">
+          <span>Browse All:</span>
+          <strong>81 Venues &amp; Map &rarr;</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content" class="info-container">
+    <!-- Quick Jump Links -->
+    <nav class="info-toc" aria-label="Page sections">
+      <a class="toc-pill" href="#weather">Weather Forecast</a>
+      <a class="toc-pill" href="#timeline">Night-Of Clock</a>
+      <a class="toc-pill" href="#rules">Last Call &amp; Strategy</a>
+      <a class="toc-pill" href="#transit">OC Transpo &amp; Night Buses</a>
+      <a class="toc-pill" href="#parking">Free Parking &amp; Skating</a>
+      <a class="toc-pill" href="#traps">Closures &amp; Traps</a>
+      <a class="toc-pill" href="#itineraries">Curated Routes</a>
+      <a class="toc-pill" href="#checklist">Action Checklist</a>
+    </nav>
+
+    <!-- 1. WEATHER FORECAST -->
+    <section id="weather" class="info-section">
+      <div class="section-heading">
+        <h2>Ottawa Weather Forecast — Thu, Dec 31, 2026</h2>
+        <span class="section-kicker" id="weather-updated-label">Forecast Snapshot · Dec 29, 2026</span>
+      </div>
+
+      <div class="weather-card">
+        <div class="weather-hero">
+          <div class="weather-headline">
+            <div class="weather-temp-big" id="weather-headline-temp">-3° / -8°C</div>
+            <div class="weather-summary">
+              <h3 id="weather-headline-cond">Cold, Crisp &amp; Partly Cloudy · Light Flurries Possible Overnight</h3>
+              <p id="weather-headline-sub">
+                Midnight feels like <strong>-12°C</strong> with light west winds (~14 km/h). Slightly milder than Ottawa's Dec 31 normal (-6°C / -14°C), but dress for sustained sub-zero outdoor waits.
+              </p>
+            </div>
+          </div>
+          <div class="weather-refresh-wrap">
+            <button id="refresh-weather-btn" class="btn" type="button">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              <span>Check Live Open-Meteo</span>
+            </button>
+            <span id="weather-live-status" style="font-size: 0.75rem; color: #B6BEC9;">Sources: Environment Canada &amp; The Weather Network</span>
+          </div>
+        </div>
+
+        <div class="weather-periods" id="weather-periods-grid">
+          <div class="weather-period">
+            <span class="wp-label">Morning</span>
+            <span class="wp-temp">-8°C</span>
+            <span class="wp-feels">Feels like -12°C</span>
+            <span class="wp-note">20% POP · Crisp &amp; partly cloudy</span>
+          </div>
+          <div class="weather-period">
+            <span class="wp-label">Afternoon (Sens 2 PM)</span>
+            <span class="wp-temp">-3°C</span>
+            <span class="wp-feels">Feels like -5°C</span>
+            <span class="wp-note">10% POP · Best window for errands &amp; skating</span>
+          </div>
+          <div class="weather-period">
+            <span class="wp-label">Evening (Drone 8:30 PM)</span>
+            <span class="wp-temp">-7°C</span>
+            <span class="wp-feels">Feels like -8°C</span>
+            <span class="wp-note">20% POP · Partly cloudy; calm cold</span>
+          </div>
+          <div class="weather-period midnight-highlight">
+            <span class="wp-label">Midnight – 3 AM</span>
+            <span class="wp-temp">-8°C</span>
+            <span class="wp-feels">Feels like -12°C</span>
+            <span class="wp-note">30% POP · Increasing clouds; chance of light flurries</span>
+          </div>
+        </div>
+
+        <div class="weather-footer">
+          <div>
+            <strong>What to wear for outdoor spectacles &amp; transit waits:</strong> Expect snow/slush left from Dec 28–29 snowfalls to refreeze on sidewalks after sunset. New Year's Day (Fri Jan 1) stays cold at <strong>-4°C / -9°C</strong> with a 30–40% chance of snow flurries.
+          </div>
+          <div class="gear-list">
+            <span class="gear-chip">Insulated coat + base layer</span>
+            <span class="gear-chip">Waterproof gripped boots</span>
+            <span class="gear-chip">Toque &amp; windproof gloves</span>
+            <span class="gear-chip">Hand warmers (Lansdowne fireworks)</span>
+            <span class="gear-chip">Check coat-check cash/policy</span>
+          </div>
+          <div style="font-size: 0.78rem; color: var(--ink-muted);">
+            Official weather links:
+            <a href="https://weather.gc.ca/en/location/index.html?coords=45.403,-75.687" target="_blank" rel="noopener">Environment Canada (Ottawa)</a> ·
+            <a href="https://www.theweathernetwork.com/en/city/ca/ontario/ottawa/7-days" target="_blank" rel="noopener">The Weather Network 7-Day</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NIGHT-OF CLOCK TIMELINE -->
+    <section id="timeline" class="info-section">
+      <div class="section-heading">
+        <h2>The Night-Of Clock (Dec 31 &rarr; Jan 1)</h2>
+        <span class="section-kicker">Key Cutoffs &amp; Spectacles</span>
+      </div>
+
+      <div class="timeline-list">
+        <div class="timeline-row">
+          <span class="timeline-time">2:00 PM</span>
+          <div class="timeline-text"><strong>Senators vs. Penguins</strong> afternoon puck drop — expect Bank St / Glebe &amp; ByWard sports pubs to fill early.</div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-time">4:00 PM</span>
+          <div class="timeline-text"><strong>Free municipal parking starts</strong> at Ottawa City Hall (110 Laurier Ave W) &amp; Dalhousie Garage (141 Clarence St).</div>
+        </div>
+        <div class="timeline-row highlight">
+          <span class="timeline-time">6:00 PM</span>
+          <div class="timeline-text"><strong>OC Transpo &amp; Para Transpo become completely FREE</strong> (fare gates open; no tapping required). Lansdowne Christmas Market opens.</div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-time">8:00 PM</span>
+          <div class="timeline-text"><strong>Canadian Museum of History Pyromusical Fireworks</strong> (Gatineau — visible from Sussex &amp; riverfront overlooks). Door tickets open at The Rainbow Bistro ($45).</div>
+        </div>
+        <div class="timeline-row highlight">
+          <span class="timeline-time">8:30 PM</span>
+          <div class="timeline-text"><strong>100-Drone Aerial Light Show</strong> above Gate 3 at Lansdowne Park (10 minutes).</div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-time">9:00 PM</span>
+          <div class="timeline-text"><strong>House of TARG</strong> plentiful $25 door tickets open; <strong>Dendera Observatory</strong> online ticket sales cut off; arrive by 9 PM for Countdown Crawl wristband pickup.</div>
+        </div>
+        <div class="timeline-row">
+          <span class="timeline-time">11:00 PM</span>
+          <div class="timeline-text"><strong>Rink of Dreams</strong> closes (City Hall); Laugh Lounge comedy show ends; several dinner seatings wrap.</div>
+        </div>
+        <div class="timeline-row highlight">
+          <span class="timeline-time">12:00 AM</span>
+          <div class="timeline-text"><strong>Midnight Fireworks at Lansdowne</strong> (12:00–12:08 AM). <strong>O-Train Line 4 (Airport) stops running.</strong></div>
+        </div>
+        <div class="timeline-row critical">
+          <span class="timeline-time">1:00 AM</span>
+          <div class="timeline-text"><strong>O-Train Line 2 stops running.</strong> First wave of venues closes (Christmas Market, CRAFT, Spark Beer, Queen St. Fare, Rainbow Bistro, Zoe's, Akira Back); Heart &amp; Crown / Aulde Dubliner kitchens close.</div>
+        </div>
+        <div class="timeline-row critical">
+          <span class="timeline-time">2:00 AM</span>
+          <div class="timeline-text"><strong>O-Train Line 1 stops running</strong> — handoff to OC Transpo Night Buses at Rideau Station. Peak closing wave (House of TARG, FONO, Dendera, Lowertown, Copper, Heart &amp; Crown, The Laff, Atomic Rooster, Lil Z's).</div>
+        </div>
+        <div class="timeline-row critical">
+          <span class="timeline-time">3:00 AM</span>
+          <div class="timeline-text"><strong>Ontario NYE Legal Alcohol Last Call</strong> (extended from 2 AM). Para Transpo ends. Late-owl venues close (MED Supper Club, Barrio, The Lookout, Grey's Social); The Urban Hall stays open alcohol-free until 5:00 AM.</div>
+        </div>
+        <div class="timeline-row critical">
+          <span class="timeline-time">7:00 AM</span>
+          <div class="timeline-text"><strong>Free Parking Gate Drop:</strong> City Hall &amp; Dalhousie Garage gates lower at 7:00 AM Jan 1 — cars left inside pay for the <em>entire stay</em>.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GENERAL RULES & CORRIDOR STRATEGY -->
+    <section id="rules" class="info-section">
+      <div class="section-heading">
+        <h2>General Rules &amp; Corridor Strategy</h2>
+        <span class="section-kicker">Last Call, Geography &amp; Entry</span>
+      </div>
+
+      <div class="info-grid info-grid-2">
+        <article class="info-card">
+          <h3>Ontario 3:00 AM Alcohol Extension</h3>
+          <p>
+            Under Ontario's liquor regulations, legal alcohol service automatically extends from 2:00 AM to <strong>3:00 AM on January 1</strong>.
+          </p>
+          <ul>
+            <li><strong>Venue discretion:</strong> Individual venues remain free to stop serving earlier — many non-club spots wrap between 11:00 PM and 1:00 AM.</li>
+            <li><strong>Age rules:</strong> Most evening parties are <strong>19+</strong> (government photo ID required). Exceptions like Drip House Somerset (18+ entry, 19+ alcohol), Barrio White Party, and The Urban Hall allow all ages/18+ with strict 19+ alcohol rules.</li>
+            <li><strong>Late-night food:</strong> Heart &amp; Crown, Aulde Dubliner, and Atomic Rooster kitchens run until <strong>1:00 AM</strong>; Spark Beer until midnight; Deacon Brodie's &amp; The Brig serve late-night food.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Commit to One Corridor for Midnight</h3>
+          <p>
+            Ottawa's three central nightlife pockets behave very differently on a sub-zero Thursday night:
+          </p>
+          <ul>
+            <li><strong>Downtown + ByWard Market = One Walkable Core:</strong> Connected on foot and directly linked by <strong>O-Train Line 1</strong> (Parliament &amp; Rideau stations). Pairing an early dinner or comedy show in one with midnight drinks in the other is seamless.</li>
+            <li><strong>Lansdowne / Glebe / Old Ottawa South = Self-Contained:</strong> Sits <strong>3+ km south</strong> along Bank Street with <strong>no O-Train station</strong>. Do not plan to bounce between Lansdowne fireworks and ByWard Market bars near midnight.</li>
+            <li><strong>Walk-in reality:</strong> If a headline ticket sells out (Union 613, Manifesto), pivot to spots with confirmed door reserves like <strong>House of TARG</strong> (9 PM) or <strong>The Rainbow Bistro</strong> ($45 door at 8 PM), or zero-cover pubs before 10 PM.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. TRANSIT & GETTING HOME -->
+    <section id="transit" class="info-section">
+      <div class="section-heading">
+        <h2>OC Transpo, O-Train &amp; Para Transpo</h2>
+        <span class="section-kicker">Free Transit After 6:00 PM</span>
+      </div>
+
+      <div class="callout-alert" style="margin-bottom: 14px;">
+        <strong>Free Ride Window:</strong> Courtesy of Safer Roads Ottawa and MADD Ottawa and Area, <strong>all OC Transpo buses, O-Train lines, and Para Transpo trips are free after 6:00 PM on Dec 31</strong>. O-Train fare gates stay open and bus riders board without tapping. On <strong>Jan 1, 2027</strong>, all buses and trains run on a <strong>Sunday schedule</strong>.
+      </div>
+
+      <div class="info-grid info-grid-2">
+        <article class="info-card">
+          <h3>Staggered O-Train Shutdowns &amp; Daytime Service</h3>
+          <ul>
+            <li><strong>Daytime Dec 31:</strong> Buses run a reduced weekday schedule with extra buses on busy routes; Line 1 follows a Friday schedule; Line 2 runs an extended weekday schedule.</li>
+            <li><strong>O-Train Line 4 (Airport):</strong> Ends at <strong>12:00 AM</strong>.</li>
+            <li><strong>O-Train Line 2 (North–South):</strong> Ends at <strong>1:00 AM</strong>.</li>
+            <li><strong>O-Train Line 1 (East–West):</strong> Ends at <strong>2:00 AM</strong>.</li>
+            <li><strong>Safe Stop (After 7:00 PM):</strong> Bus riders can ask drivers for Safe Stop drop-offs between designated stops along the route.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Overnight Night Buses (Rideau Station Hub)</h3>
+          <p>
+            Once O-Train Line 1 closes at 2:00 AM, Night Bus routes extend downtown to <strong>Rideau Station</strong> roughly <strong>every 30 minutes</strong> overnight. Note: <strong>N39 &amp; N45 skip westbound Lees Station</strong> on the N-Rideau branch.
+          </p>
+          <div class="bus-grid">
+            <div class="bus-pill"><span class="bus-code">N39</span>Place d'Orléans / Trim</div>
+            <div class="bus-pill"><span class="bus-code">N45</span>Hospital</div>
+            <div class="bus-pill"><span class="bus-code">N57</span>Bayshore</div>
+            <div class="bus-pill"><span class="bus-code">N61</span>Terry Fox</div>
+            <div class="bus-pill"><span class="bus-code">N75</span>Barrhaven</div>
+            <div class="bus-pill"><span class="bus-code">N105</span>Airport</div>
+          </div>
+        </article>
+
+        <article class="info-card">
+          <h3>Leaving Lansdowne &amp; Bank Street South</h3>
+          <p>
+            No O-Train serves Lansdowne Park. Board northbound <strong>Route 6</strong> or <strong>Route 7</strong> along Bank Street (~26 min from Rideau Centre to Lansdowne including walks).
+          </p>
+          <ul>
+            <li>Regular late Route 6 &amp; 7 departures wrap around <strong>1:00 AM – 2:00 AM</strong> — check live final departures in the Transit app if staying at House of TARG or MED Supper Club past 1 AM.</li>
+            <li>TD Place's standalone event-ticket transit promo does not apply to the Christmas Market, but OC Transpo's free citywide window after 6:00 PM covers your ride regardless.</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Para Transpo Midnight Booking Rule</h3>
+          <p>
+            Para Transpo is <strong>free after 6:00 PM</strong> and runs until <strong>3:00 AM</strong> (last general booking 2:30 AM; rural 2:00 AM; cancellation line open until 3:00 AM).
+          </p>
+          <div class="callout-alert callout-danger" style="margin-top: 8px;">
+            <strong>Book by Wed Dec 30:</strong> Any Para Transpo trip for <strong>midnight or later</strong> MUST be booked the day before (Wednesday, December 30) by calling <a href="tel:6135605000"><strong>613-560-5000</strong></a>.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. FREE PARKING & SKATING -->
+    <section id="parking" class="info-section">
+      <div class="section-heading">
+        <h2>Free Municipal Parking &amp; Outdoor Skating</h2>
+        <span class="section-kicker">Designated Drivers &amp; Ice Conditions</span>
+      </div>
+
+      <div class="info-grid info-grid-2">
+        <article class="info-card">
+          <h3>Free Parking Garages (4 PM Dec 31 – 7 AM Jan 1)</h3>
+          <p>
+            Designated drivers receive free overnight parking with exit gates raised at two municipal garages:
+          </p>
+          <ul>
+            <li><strong>Ottawa City Hall Garage:</strong> 110 Laurier Ave W (<a href="https://www.google.com/maps/search/?api=1&query=110+Laurier+Ave+W+Ottawa+ON" target="_blank" rel="noopener">Google Maps ↗</a>)</li>
+            <li><strong>Dalhousie Garage (ByWard Market):</strong> 141 Clarence St (<a href="https://www.google.com/maps/search/?api=1&query=141+Clarence+St+Ottawa+ON" target="_blank" rel="noopener">Google Maps ↗</a>)</li>
+          </ul>
+          <p style="margin-top: 10px; color: var(--status-sold-fg); font-weight: 600;">
+            Strict 7:00 AM Trap: Exit gates lower at 7:00 AM on January 1. Any vehicle still inside is charged for the <em>entire time</em> spent in the garage.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Do Not Count on Rideau Canal Skating</h3>
+          <p>
+            Unlike last winter's Dec 31 opening, the NCC had <strong>not confirmed an opening date for the Rideau Canal Skateway</strong> as of late December 2026. Use Ottawa's two refrigerated outdoor rinks instead:
+          </p>
+          <ul>
+            <li><strong>Rink of Dreams (City Hall, 110 Laurier Ave W):</strong> Confirmed Dec 31 hours <strong>7:00 AM – 11:00 PM</strong>, free, steps from Elgin St.</li>
+            <li><strong>Patinoire Laiterie de l'Outaouais (Lansdowne):</strong> Free outdoor rink hosting <strong>DJ Skate (6:00 PM – 9:00 PM)</strong> during the Christmas Market.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. EARLY-CLOSING TRAPS & PERMANENT CLOSURES -->
+    <section id="traps" class="info-section">
+      <div class="section-heading">
+        <h2>Closures, Early-Closing Traps &amp; Mix-Ups</h2>
+        <span class="section-kicker">Avoid Wasting a Cold Walk</span>
+      </div>
+
+      <div class="trap-list">
+        <div class="trap-item">
+          <strong>Irene's Pub (885 Bank St, Glebe) — Closes at 5:00 PM</strong>
+          <span>Confirmed Dec 31 hours are 12:00 PM – 5:00 PM with no evening band. Great for an afternoon pint, not a countdown.</span>
+        </div>
+        <div class="trap-item">
+          <strong>Clocktower Brew Pub (575 Bank St, Glebe) — Permanently Closed</strong>
+          <span>Older online guides still list the original Glebe Clocktower; the building now houses a Turkish restaurant.</span>
+        </div>
+        <div class="trap-item">
+          <strong>Patty Boland's (101 Clarence St, ByWard) — Permanently Closed</strong>
+          <span>Now operates as HuBar, hosting a club-style DJ event (Eventbrite already showing "Sales ended").</span>
+        </div>
+        <div class="trap-item">
+          <strong>The Belmont (1169 Bank St, OOS) — Closes at 9:00 PM</strong>
+          <span>Official Thursday close is 9:00 PM with no NYE extension announced. Book strictly for an early small-plates dinner.</span>
+        </div>
+        <div class="trap-item">
+          <strong>3 Brasseurs (240 Sparks St, Downtown) — Closes at 11:00 PM</strong>
+          <span>Standard Thursday closing time is 11:00 PM — don't rely on it for a midnight toast.</span>
+        </div>
+        <div class="trap-item">
+          <strong>The Standard's Sippin' Santa — Already Ended (Dec 23)</strong>
+          <span>The holiday cocktail pop-up wrapped on December 23.</span>
+        </div>
+        <div class="trap-item">
+          <strong>Lowertown Brewery vs. Sky Lounge (Both 73 York St)</strong>
+          <span>Ground-floor Lowertown Brewery is the $7 Liquid Gold craft beer party; Sky Lounge upstairs is a separate nightclub event.</span>
+        </div>
+        <div class="trap-item">
+          <strong>Login Bar &amp; Lounge (354 Elgin St) — Unconfirmed</strong>
+          <span>Regular Thursday karaoke listing is unconfirmed for Dec 31. Use Royal Oak (Bank) or Swizzles for confirmed NYE karaoke.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CURATED NON-CLUB ITINERARIES -->
+    <section id="itineraries" class="info-section">
+      <div class="section-heading">
+        <h2>5 Curated Non-Club Itineraries</h2>
+        <span class="section-kicker">Single-Corridor Pacing</span>
+      </div>
+
+      <div class="info-grid info-grid-2">
+        <article class="itinerary-card">
+          <span class="itinerary-num">Route 01 · ByWard Market</span>
+          <h3>The Comedy-to-Cocktails Market Route</h3>
+          <p>Grab a walk-in burger at <strong>Chez Lucien</strong>, catch <strong>Paul Thompson</strong> at <strong>Laugh Lounge</strong> (9–11 PM), then walk steps down York St to <strong>Lowertown Brewery</strong> ($7 + fees, midnight champagne), <strong>The Laff</strong> (free, DJ Poundkey), or <strong>Dendera's Oasis</strong> ($20 + HST adv, free coat check) — all wrapping cleanly at 2:00 AM near Rideau Station.</p>
+        </article>
+
+        <article class="itinerary-card">
+          <span class="itinerary-num">Route 02 · Downtown &rarr; ByWard ($0 Cover)</span>
+          <h3>The Zero-Cover Live-Music Pub Circuit</h3>
+          <p>Start with a free skate at <strong>Rink of Dreams</strong> (open to 11 PM) or watch the <strong>8 PM Museum of History fireworks</strong> from Sussex overlooks, move through <strong>The Aulde Dubliner</strong> (live bands 8 PM &amp; 9 PM), pop into <strong>Nan's Parlour</strong> for Tropic Tiki NYE (10 PM), and finish with late pizza &amp; 90s hip-hop DJs at <strong>Lil Z's Pizza Parlour</strong>. Total cover: <strong>$0</strong>.</p>
+        </article>
+
+        <article class="itinerary-card">
+          <span class="itinerary-num">Route 03 · Lansdowne &amp; Old Ottawa South</span>
+          <h3>The Lansdowne Spectacle + Anti-Club Arcade</h3>
+          <p>Catch the <strong>8:30 PM Capital Drone Show</strong> and hot cider at the <strong>Ottawa Christmas Market</strong>, then walk south along Bank St right before 9:00 PM to claim <strong>$25 door tickets</strong> at <strong>House of TARG</strong> for a 6-piece live Funkadelic tribute, late-night perogies, and unlimited pinball/arcade play until 2:00 AM.</p>
+        </article>
+
+        <article class="itinerary-card">
+          <span class="itinerary-num">Route 04 · Downtown &amp; Centretown</span>
+          <h3>The New-Venue Cocktail &amp; Wine Explorer</h3>
+          <p>Open with a historic farewell drink at <strong>Stolen Goods</strong> (if you catch an OpenTable cancellation) or <strong>$15 pizza &amp; craft beer at Spark Beer</strong>, then head to brand-new <strong>Tough Luck Wine Bar</strong> (arrive early for FCFS silver disco, $20 on bill) or <strong>FONO Hi-Fi Lounge</strong> ($75 all-in oysters, canapés, dessert &amp; bubbles — book immediately).</p>
+        </article>
+
+        <article class="itinerary-card">
+          <span class="itinerary-num">Route 05 · Late Owls (Until 3:00 AM)</span>
+          <h3>The Late-Owl 3:00 AM Cultural Night</h3>
+          <p>Book the 4-course <strong>Carnaval Gala dinner at Barrio</strong> ($85, unlocking 20% off the party) and stay through <strong>Réveillon 2027</strong> until 3:00 AM — or pair <strong>MED Supper Club</strong>'s 8:00 PM formal dinner seating ($150–$190) with a 3:00 AM finish right beside Lansdowne's midnight fireworks.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. ACTION CHECKLIST -->
+    <section id="checklist" class="info-section">
+      <div class="section-heading">
+        <h2>Pre-NYE Action Checklist</h2>
+        <span class="section-kicker">Tap to Check Off (Saved Locally)</span>
+      </div>
+
+      <div class="checklist-group" id="action-checklist">
+        <label class="checklist-item">
+          <input type="checkbox" data-check-id="check-speakeasy" />
+          <div>
+            <span class="checklist-day">Urgent · Today (Tue, Dec 29)</span>
+            <span class="checklist-body"><strong>Speakeasy Ottawa dinner sales close permanently tonight (Dec 29)</strong> — 75-guest cap. Also lock in remaining spots for <strong>FONO</strong> (Almost full), <strong>Drip House</strong> (Few left), <strong>Pure Havana</strong> (10 left), <strong>The Lookout</strong>, <strong>Club SAW</strong>, <strong>Barrio</strong> ($45 tier), and <strong>Dendera Observatory</strong> (4+ group discount).</span>
+          </div>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" data-check-id="check-crawl" />
+          <div>
+            <span class="checklist-day">Tue Dec 29 – Wed Dec 30</span>
+            <span class="checklist-body">If joining <strong>The Countdown Crawl</strong>, grab the $45 tier before it jumps to $50 on Dec 31. Reserve <strong>Charlotte</strong>'s charcuterie tables or check OpenTable cancellations for <strong>Stolen Goods</strong>' final night ever.</span>
+          </div>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" data-check-id="check-paratranspo" />
+          <div>
+            <span class="checklist-day">Deadline · Wed, Dec 30</span>
+            <span class="checklist-body">Call <strong>613-560-5000</strong> to pre-book <strong>Para Transpo</strong> for any trip at midnight or later.</span>
+          </div>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" data-check-id="check-calls" />
+          <div>
+            <span class="checklist-day">Wed, Dec 30</span>
+            <span class="checklist-body">Phone walk-in backups to confirm holiday hours &amp; kitchen cutoffs: <strong>D'Arcy McGee's</strong> (613-230-4433), <strong>The Manx</strong> (613-231-2070), <strong>Glebe Central Pub</strong> (613-235-2624), <strong>Apothecary Lounge</strong> (613-421-0820), <strong>Level One</strong> (613-979-7529), <strong>Mulligans</strong> (613-422-6333), and <strong>MacLaren's</strong> (613-236-2766).</span>
+          </div>
+        </label>
+
+        <label class="checklist-item">
+          <input type="checkbox" data-check-id="check-dec31" />
+          <div>
+            <span class="checklist-day">Night Of · Thu, Dec 31</span>
+            <span class="checklist-body">Arrive by <strong>8:00 PM</strong> for $45 door tickets at <strong>The Rainbow Bistro</strong>; by <strong>9:00 PM</strong> for <strong>House of TARG</strong> door tickets, <strong>Dendera Observatory</strong> online cutoff, or Countdown Crawl wristband pickup; and exit free municipal parking garages strictly before <strong>7:00 AM Jan 1</strong>.</span>
+          </div>
+        </label>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Ottawa NYE 2026 Non-Club Guide</strong> · Sources: Ottawa Non-Club NYE Guide (Dec 27, 2026), City of Ottawa, OC Transpo, Environment Canada, The Weather Network.
+      </div>
+      <div>
+        <a href="index.html">&larr; Back to Venues &amp; Interactive Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/info.js"></script>
+</body>
+</html>
