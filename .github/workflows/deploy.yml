@@ -41,26 +41,31 @@ jobs:
           node --check site/js/venues.js
           node --check site/js/info.js
 
-      - name: Verify AWS credentials are configured
+      - name: Check AWS authentication mode
+        id: aws-auth-mode
         env:
           AWS_ROLE_TO_ASSUME: ${{ secrets.AWS_ROLE_TO_ASSUME }}
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
         run: |
-          if [[ -z "${AWS_ROLE_TO_ASSUME}" && ( -z "${AWS_ACCESS_KEY_ID}" || -z "${AWS_SECRET_ACCESS_KEY}" ) ]]; then
+          if [[ -n "${AWS_ROLE_TO_ASSUME}" ]]; then
+            echo "mode=oidc" >> "$GITHUB_OUTPUT"
+          elif [[ -n "${AWS_ACCESS_KEY_ID}" && -n "${AWS_SECRET_ACCESS_KEY}" ]]; then
+            echo "mode=keys" >> "$GITHUB_OUTPUT"
+          else
             echo "::error::Missing AWS credentials. Set AWS_ROLE_TO_ASSUME (recommended OIDC) or AWS_ACCESS_KEY_ID + AWS_SECRET_ACCESS_KEY in repository secrets."
             exit 1
           fi
 
       - name: Configure AWS credentials (OIDC)
-        if: ${{ secrets.AWS_ROLE_TO_ASSUME != '' }}
+        if: steps.aws-auth-mode.outputs.mode == 'oidc'
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_TO_ASSUME }}
           aws-region: ${{ env.AWS_REGION }}
 
       - name: Configure AWS credentials (Access Keys)
-        if: ${{ secrets.AWS_ROLE_TO_ASSUME == '' }}
+        if: steps.aws-auth-mode.outputs.mode == 'keys'
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
