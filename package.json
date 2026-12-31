@@ -1,0 +1,12 @@
+{
+  "name": "ottawa-nye-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ottawa NYE 2026 Non-Club Venue Guide & Interactive Map",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

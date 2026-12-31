@@ -71,6 +71,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Ottawa Lansdowne Park / NYE Guide',
     sourceUrl: 'https://www.ottawachristmasmarket.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/ottawa.xmas.market/', facebook: 'https://www.facebook.com/ottawaxmasmarket/', tiktok: 'https://www.tiktok.com/@ottawa.xmas.market', x: 'https://x.com/ottawaxmasmkt' },
     tags: ['outdoor', 'free', 'fireworks', 'drones', 'skating', 'live-music', 'all-ages'],
   },
   {
@@ -98,6 +99,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'House of TARG / Eventbrite',
     sourceUrl: 'https://www.houseoftarg.com/',
     phone: null,
+    socials: { facebook: 'https://www.facebook.com/houseoftarghouseoftarg', x: 'https://x.com/HouseofTarg' },
     tags: ['live-music', 'arcade', 'pinball', 'perogies', 'funk', 'vinyl', 'door-tickets'],
   },
   {
@@ -125,6 +127,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / CRAFT Beer Market',
     sourceUrl: 'https://www.craftbeermarket.ca/locations/ottawa/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/craftbeermarket/', facebook: 'https://www.facebook.com/Craftbeermarket' },
     tags: ['craft-beer', 'dj', 'dinner', 'champagne', 'lansdowne'],
   },
   {
@@ -152,6 +155,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / OpenTable / ToDoCanada',
     sourceUrl: 'https://medsupperclub.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/medsupperclub/' },
     tags: ['gala', 'formal', 'dinner', 'late-owl', '3am', 'prosecco'],
   },
   {
@@ -179,6 +183,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Cantina Gia / NYE Guide',
     sourceUrl: 'https://www.cantinagia.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/cantinagia/', facebook: 'https://www.facebook.com/cantinagia', x: 'https://x.com/CantinaGia' },
     tags: ['dinner', 'italian', 'wine', 'glebe'],
   },
   {
@@ -206,6 +211,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'LOCAL Public Eatery / NYE Guide',
     sourceUrl: 'https://localpubliceatery.com/neighbourhoods/lansdowne/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/localpubliceatery/', facebook: 'https://www.facebook.com/LOCALLansdowne' },
     tags: ['pub', 'walk-in', 'free', 'lansdowne'],
   },
   {
@@ -233,6 +239,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'OpenTable / JOEY Lansdowne',
     sourceUrl: 'https://joeyrestaurants.com/location/joey-lansdowne',
     phone: '613-695-5639',
+    socials: { instagram: 'https://www.instagram.com/joeyrestaurants/', facebook: 'https://www.facebook.com/JOEYRestaurants', tiktok: 'https://www.tiktok.com/@joeyrestaurants' },
     tags: ['lounge', 'cocktails', 'walk-in', 'lansdowne'],
   },
   {
@@ -260,6 +267,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Jack Astor’s / NYE Guide',
     sourceUrl: 'https://jackastors.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/jack_astors/', facebook: 'https://www.facebook.com/jackastors' },
     tags: ['sports-bar', 'walk-in', 'free', 'lansdowne'],
   },
   {
@@ -287,6 +295,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Glebe Central Pub / NYE Guide',
     sourceUrl: 'https://www.glebecentralpub.com/',
     phone: '613-235-2624',
+    socials: { instagram: 'https://www.instagram.com/glebecetralpub/', facebook: 'https://www.facebook.com/GlebeCentralPub', x: 'https://x.com/GlebeCentralPub' },
     tags: ['pub', 'sports', 'sens', 'walk-in', 'free', 'glebe'],
   },
   {
@@ -314,6 +323,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'The Senate Tavern / NYE Guide',
     sourceUrl: 'https://thesenate.ca/',
     phone: '613-731-9191',
+    socials: { instagram: 'https://www.instagram.com/senatetavern/', facebook: 'https://www.facebook.com/thesenatetavern' },
     tags: ['sports', 'pub', 'sens', 'hockey', 'walk-in', 'free'],
   },
   {
@@ -341,6 +351,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Quinn’s Ale House / NYE Guide',
     sourceUrl: 'https://quinnsalehouse.com/',
     phone: '613-523-4400',
+    socials: { instagram: 'https://www.instagram.com/ashtonbrew/', facebook: 'https://www.facebook.com/ashtonbrew' },
     tags: ['pub', 'craft-beer', 'walk-in', 'free'],
   },
 
@@ -372,6 +383,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Stolen Goods / OpenTable',
     sourceUrl: 'https://www.stolengoodscocktailbar.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/stolengoodscocktailbar/' },
     tags: ['cocktails', 'speakeasy', 'historic', 'closing-night', 'small-plates'],
   },
   {
@@ -397,8 +409,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 3,
     standout: true,
     sourceName: 'Eventbrite / FONO Hi-Fi',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://fono613.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/fono.613/', tiktok: 'https://www.tiktok.com/@fono613' },
     tags: ['hifi', 'oysters', 'canapes', 'cocktails', 'new-venue', 'dj'],
   },
   {
@@ -426,6 +439,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Charlotte Ottawa',
     sourceUrl: 'https://www.charlotteottawa.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/charlotteottawa/' },
     tags: ['cocktails', 'wine', 'charcuterie', 'dj', 'late-owl', 'elgin'],
   },
   {
@@ -451,8 +465,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Rabbit Hole Ottawa / NYE Guide',
-    sourceUrl: 'https://www.rabbitholeott.com/',
+    sourceUrl: 'https://www.rabbitholeott.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/rabbitholeott/' },
     tags: ['speakeasy', 'cocktails', 'disco', 'dj', 'door-tickets'],
   },
   {
@@ -480,6 +495,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'AllEvents / ToDoCanada / Escape Manor',
     sourceUrl: 'https://www.escapemanor.com/ottawa',
     phone: '613-695-1655',
+    socials: { instagram: 'https://www.instagram.com/escape_manor/', facebook: 'https://www.facebook.com/EscapeManor', x: 'https://x.com/EscapeManor' },
     tags: ['escape-room', 'darts', 'magician', 'masquerade', 'cocktails', 'elgin'],
   },
   {
@@ -507,6 +523,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Flora Hall / Eventbrite / NYE Guide',
     sourceUrl: 'https://florahallbrewing.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/florahallbeer/', facebook: 'https://www.facebook.com/florahallbrewing' },
     tags: ['craft-beer', 'brewery', 'cask-ale', 'dj', 'overlooked'],
   },
   {
@@ -534,6 +551,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Spark Beer',
     sourceUrl: 'https://spark.beer/',
     phone: '613-663-9997',
+    socials: { instagram: 'https://www.instagram.com/spark.beer/', facebook: 'https://www.facebook.com/spark.beer' },
     tags: ['craft-beer', 'pizza', 'free', 'cava', 'chinatown'],
   },
   {
@@ -586,8 +604,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Eventbrite / Drip House',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://driphousecoffee.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/driphouseottawa/', facebook: 'https://www.facebook.com/driphouseottawa/' },
     tags: ['cocktails', 'martinis', 'fries', 'dj', 'rnb', 'chinatown'],
   },
   {
@@ -615,6 +634,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / Queen St. Fare',
     sourceUrl: 'https://www.queenstfare.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/queenstfare/' },
     tags: ['live-music', 'queer', 'lgbtq', 'dj', 'door-tickets'],
   },
   {
@@ -642,6 +662,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Atomic Rooster / NYE Guide',
     sourceUrl: 'https://atomicrooster.ca/',
     phone: '613-569-1000',
+    socials: { instagram: 'https://www.instagram.com/atomicroosterottawa/', facebook: 'https://www.facebook.com/Atomic-Rooster-267649179945257', x: 'https://x.com/roosteratomic' },
     tags: ['live-music', 'free', 'walk-in', 'late-kitchen', 'dive-bar'],
   },
   {
@@ -669,6 +690,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'The Powergoats / D’Arcy McGee’s',
     sourceUrl: 'https://www.darcymcgees.com/',
     phone: '613-230-4433',
+    socials: { instagram: 'https://www.instagram.com/darcymcgees44sparks/' },
     tags: ['irish-pub', 'live-music', 'free', 'walk-in', 'sparks'],
   },
   {
@@ -694,8 +716,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Pure Havana / AllEvents',
-    sourceUrl: 'https://www.purehavana.ca/',
+    sourceUrl: 'https://pure-havana.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/purehavana/', facebook: 'https://www.facebook.com/purehavana' },
     tags: ['salsa', 'latin', 'dancing', 'workshop', 'champagne'],
   },
   {
@@ -723,6 +746,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Karaoke Crowd / NYE Guide',
     sourceUrl: 'https://royaloakpubs.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/royaloakpubs/' },
     tags: ['karaoke', 'pub', 'free', 'walk-in'],
   },
   {
@@ -750,6 +774,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Karaoke Crowd / Swizzles',
     sourceUrl: 'https://www.swizzles.ca/',
     phone: '613-232-4200',
+    socials: { instagram: 'https://www.instagram.com/swizzlesbar/' },
     tags: ['karaoke', 'lgbtq', 'dive-bar', 'free', 'walk-in'],
   },
   {
@@ -775,8 +800,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 1,
     standout: false,
     sourceName: 'Eventbrite / Farm Haus Events',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://www.eventbrite.ca/e/new-years-eve-180-kent-tickets-2004810522240',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/farmhausevents/' },
     tags: ['queer', 'lgbtq', 'pub', 'community'],
   },
   {
@@ -804,6 +830,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Fairmont Château Laurier',
     sourceUrl: 'https://www.fairmont.com/laurier-ottawa/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/fairmontlaurier/', facebook: 'https://www.facebook.com/FairmontChateauLaurier', x: 'https://x.com/FairmontLaurier' },
     tags: ['jazz', 'live-music', 'cocktails', 'dinner', 'hotel', 'luxury'],
   },
   {
@@ -831,6 +858,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Fairmont Château Laurier',
     sourceUrl: 'https://www.fairmont.com/laurier-ottawa/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/fairmontlaurier/', facebook: 'https://www.facebook.com/FairmontChateauLaurier', x: 'https://x.com/FairmontLaurier' },
     tags: ['dinner', 'tasting-menu', 'dj', 'luxury'],
   },
   {
@@ -858,6 +886,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'National Arts Centre',
     sourceUrl: 'https://nac-cna.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/NAC.CNA/', facebook: 'https://www.facebook.com/CanadasNAC.CNAduCanada', x: 'https://x.com/canadasnac' },
     tags: ['theatre', 'live-music', 'dinner', 'culture'],
   },
   {
@@ -883,7 +912,7 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 3,
     standout: false,
     sourceName: 'SBK Festival / ToDoCanada',
-    sourceUrl: 'https://www.todocanada.ca/',
+    sourceUrl: 'https://www.marriott.com/en-us/hotels/yowsi-sheraton-ottawa-hotel/overview/',
     phone: null,
     tags: ['latin', 'salsa', 'dancing', 'ballroom', 'singles'],
   },
@@ -912,6 +941,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Union Local 613',
     sourceUrl: 'https://union613.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/613union613/', facebook: 'https://www.facebook.com/UnionLocal613', x: 'https://x.com/unionlocal613' },
     tags: ['whiskey', 'speakeasy', 'sold-out', 'dj'],
   },
   {
@@ -939,6 +969,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Deacon Brodie’s / NYE Guide',
     sourceUrl: 'https://www.deaconbrodies.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/deaconspub/', tiktok: 'https://www.tiktok.com/@deaconspub' },
     tags: ['whisky', 'pub', 'free', 'walk-in', 'late-kitchen', 'elgin'],
   },
   {
@@ -966,6 +997,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'The Manx / NYE Guide',
     sourceUrl: 'https://www.manxpub.com/',
     phone: '613-231-2070',
+    socials: { instagram: 'https://www.instagram.com/manxpub/' },
     tags: ['pub', 'cozy', 'free', 'walk-in', 'elgin'],
   },
   {
@@ -991,8 +1023,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 1,
     standout: false,
     sourceName: 'Sir John A Pub / NYE Guide',
-    sourceUrl: 'https://sirjohnapub.ca/',
+    sourceUrl: 'https://www.sirjohna.ca/',
     phone: '613-567-2746',
+    socials: { instagram: 'https://www.instagram.com/sirjohnaelgin/', facebook: 'https://www.facebook.com/pages/Sir-John-A-Pub' },
     tags: ['pub', 'free', 'walk-in', 'elgin'],
   },
   {
@@ -1020,6 +1053,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'thegilmour.ca / NYE Guide',
     sourceUrl: 'https://www.thegilmour.ca/',
     phone: '613-787-7778',
+    socials: { instagram: 'https://www.instagram.com/thegilmourbar/' },
     tags: ['pub', 'dive-bar', 'free', 'walk-in', 'budget'],
   },
   {
@@ -1074,6 +1108,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'MacLaren’s on Elgin / NYE Guide',
     sourceUrl: 'https://maclarens.com/',
     phone: '613-236-2766',
+    socials: { instagram: 'https://www.instagram.com/maclarensonelgin/' },
     tags: ['pool', 'billiards', 'activity', 'free', 'walk-in', 'elgin'],
   },
   {
@@ -1099,7 +1134,7 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Mulligans Golf Bar / NYE Guide',
-    sourceUrl: 'https://www.mulligansgolfbar.com/',
+    sourceUrl: null,
     phone: '613-422-6333',
     tags: ['golf', 'activity', 'lounge', 'cocktails'],
   },
@@ -1128,6 +1163,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: '@cityafterlight / NYE Guide',
     sourceUrl: 'https://www.instagram.com/cityafterlight/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/cityafterlight/' },
     tags: ['vinyl', 'listening-bar', 'cocktails', 'underground'],
   },
   {
@@ -1155,6 +1191,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'City of Ottawa',
     sourceUrl: 'https://ottawa.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/villedottawa/', facebook: 'https://www.facebook.com/villedottawa', x: 'https://x.com/ottawacity' },
     tags: ['skating', 'outdoor', 'free', 'all-ages', 'activity'],
   },
   {
@@ -1182,6 +1219,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Cocotte Bistro / NYE Guide',
     sourceUrl: 'https://cocottebistro.com/',
     phone: null,
+    socials: { linktree: 'https://linktr.ee/cocottebistro' },
     tags: ['dinner', 'french', 'prix-fixe'],
   },
   {
@@ -1209,6 +1247,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Restaurant Arlo / NYE Guide',
     sourceUrl: 'https://restaurantarlo.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/arlo.ottawa/' },
     tags: ['dinner', 'wine', 'prix-fixe'],
   },
   {
@@ -1234,8 +1273,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 4,
     standout: false,
     sourceName: 'Gitanes / NYE Guide',
-    sourceUrl: 'https://www.gitanes.ca/',
+    sourceUrl: 'https://www.gitanes.co/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/gitanes/' },
     tags: ['dinner', 'champagne', 'cocktails', 'elgin'],
   },
   {
@@ -1263,6 +1303,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'North & Navy / NYE Guide',
     sourceUrl: 'https://northandnavy.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/northandnavy/', facebook: 'https://www.facebook.com/northandnavy', x: 'https://x.com/northandnavy' },
     tags: ['dinner', 'italian', 'fine-dining'],
   },
   {
@@ -1290,6 +1331,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Fauna Ottawa / NYE Guide',
     sourceUrl: 'https://www.faunaottawa.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/faunaottawa/', facebook: 'https://www.facebook.com/Faunaottawa' },
     tags: ['dinner', 'tasting-menu', 'fine-dining'],
   },
   {
@@ -1317,6 +1359,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Beckta / NYE Guide',
     sourceUrl: 'https://beckta.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/beckta_ottawa/', facebook: 'https://www.facebook.com/Becktadiningwinebar', x: 'https://x.com/Becktadining' },
     tags: ['dinner', 'wine', 'fine-dining', 'elgin'],
   },
 
@@ -1348,6 +1391,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'dendera.ca/nye',
     sourceUrl: 'https://dendera.ca/nye',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/dendera.lounge.ottawa/' },
     tags: ['cocktails', 'new-venue', 'masquerade', 'live-music', 'canapes', 'dj', 'door-tickets'],
   },
   {
@@ -1375,6 +1419,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / Lowertown Brewery',
     sourceUrl: 'https://www.lowertownbrewery.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/lowertownottawa/', facebook: 'https://www.facebook.com/LowertownBreweryOttawa' },
     tags: ['craft-beer', 'brewery', 'champagne', 'dj', 'budget', 'byward'],
   },
   {
@@ -1400,7 +1445,7 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Eventbrite / Andaz Ottawa',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://www.hyatt.com/andaz/en-US/yowaz-andaz-ottawa-byward-market/dining',
     phone: null,
     tags: ['rooftop', 'cocktails', 'skyline', 'dj', 'champagne'],
   },
@@ -1429,6 +1474,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'therainbow.ca',
     sourceUrl: 'https://therainbow.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/rainbowbistro/' },
     tags: ['live-music', 'disco', 'door-tickets', 'byward'],
   },
   {
@@ -1456,6 +1502,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / Speakeasy Ottawa',
     sourceUrl: 'https://www.speakeasyottawa.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/speakeasy_ottawa/' },
     tags: ['speakeasy', 'burlesque', 'magic', 'live-music', 'masquerade', 'late-owl'],
   },
   {
@@ -1481,8 +1528,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: true,
     sourceName: 'Laugh Lounge / Ticket Tailor',
-    sourceUrl: 'https://www.laughloungeottawa.com/',
+    sourceUrl: 'https://laughlounge.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/laughloungeottawa/', facebook: 'https://www.facebook.com/laughloungeottawa' },
     tags: ['comedy', 'stand-up', 'york-st', 'early'],
   },
   {
@@ -1510,6 +1558,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'LavenderGrill.com',
     sourceUrl: 'https://www.lavendergrill.com/',
     phone: '613-569-6605',
+    socials: { instagram: 'https://www.instagram.com/lavendergrill/', facebook: 'https://www.facebook.com/Lavendergrillcanada' },
     tags: ['jazz', 'live-music', 'dinner', 'cocktails'],
   },
   {
@@ -1537,6 +1586,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / Barrio Ottawa',
     sourceUrl: 'https://www.eventbrite.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/barrio.ottawa/' },
     tags: ['latin', 'brazilian', 'dancing', 'late-owl', '3am', 'cava'],
   },
   {
@@ -1564,6 +1614,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Heart & Crown',
     sourceUrl: 'https://heartandcrown.pub/',
     phone: '613-562-0674',
+    socials: { instagram: 'https://www.instagram.com/heartandcrown/', facebook: 'https://www.facebook.com/heartandcrownbyward' },
     tags: ['irish-pub', 'live-music', 'tiki', 'dj', 'free', 'walk-in', 'late-kitchen'],
   },
   {
@@ -1591,6 +1642,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Heart & Crown / Aulde Dubliner',
     sourceUrl: 'https://heartandcrown.pub/location/the-aulde-dubliner-pour-house/',
     phone: '613-241-0066',
+    socials: { instagram: 'https://www.instagram.com/heartandcrown/', facebook: 'https://www.facebook.com/heartandcrownbyward' },
     tags: ['irish-pub', 'live-music', 'free', 'walk-in', 'late-kitchen'],
   },
   {
@@ -1618,6 +1670,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: '613today / The Laff',
     sourceUrl: 'https://www.thelaff.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/thelaffottawa/' },
     tags: ['tavern', 'vinyl', 'dj', 'free', 'walk-in', 'historic'],
   },
   {
@@ -1645,6 +1698,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'ma.to (Lil Z’s) / NYE Guide',
     sourceUrl: 'https://lilzpizza.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/lilzpizza/', tiktok: 'https://www.tiktok.com/@lilzpizza' },
     tags: ['pizza', 'hip-hop', 'rnb', 'dj', 'free', 'walk-in'],
   },
   {
@@ -1672,6 +1726,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Latin Sparks / St. Brigid’s',
     sourceUrl: 'https://latinsparks.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/latinsparksfestival/', facebook: 'https://www.facebook.com/LatinSparksFestival', tiktok: 'https://www.tiktok.com/@latinsparksfestival' },
     tags: ['latin', 'live-music', 'cabaret', 'aerial', 'historic'],
   },
   {
@@ -1699,6 +1754,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / SAW Centre',
     sourceUrl: 'https://saw-centre.com/',
     phone: '613-236-6181',
+    socials: { instagram: 'https://www.instagram.com/saw_centre/' },
     tags: ['queer', 'lgbtq', 'tarot', 'dj', 'accessible'],
   },
   {
@@ -1724,7 +1780,7 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 3,
     standout: false,
     sourceName: 'Eventbrite / The Urban Hall',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://theurbanhall.com/',
     phone: null,
     tags: ['live-music', 'latin', 'late-owl', '5am', 'all-ages'],
   },
@@ -1753,6 +1809,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Eventbrite / The Lookout',
     sourceUrl: 'https://www.thelookoutbar.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/thelookoutbar/', facebook: 'https://www.facebook.com/LookoutOttawa' },
     tags: ['drag', 'cabaret', 'lgbtq', 'late-owl', '3am'],
   },
   {
@@ -1778,8 +1835,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 1,
     standout: false,
     sourceName: 'Eventbrite / Grey’s Social',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://www.greyssocialeatery.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/greyssocialeatery/', facebook: 'https://www.facebook.com/greyssocialeatery', tiktok: 'https://www.tiktok.com/@greyssocialeatery' },
     tags: ['budget', 'late-owl', '3am', 'byward'],
   },
   {
@@ -1805,8 +1863,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 3,
     standout: false,
     sourceName: 'Eventbrite / Back to Brooklyn',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://backtobrooklyn.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/backtobrooklyn613/', facebook: 'https://www.facebook.com/375327499647369' },
     tags: ['open-bar', 'late-owl', 'byward'],
   },
   {
@@ -1834,6 +1893,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Working Title Kitchen',
     sourceUrl: 'https://workingtitleottawa.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/workingtitleottawa/', facebook: 'https://www.facebook.com/WorkingTitleOttawa', tiktok: 'https://www.tiktok.com/@workingtitleottawa', x: 'https://x.com/WorkingtitleYOW' },
     tags: ['dinner', 'speakeasy', 'dj', 'sold-out', 'historic'],
   },
   {
@@ -1859,8 +1919,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Apothecary Lounge / newyears-eve.com',
-    sourceUrl: 'https://www.starlingottawa.com/',
+    sourceUrl: 'https://www.starlingottawa.ca/',
     phone: '613-421-0820',
+    socials: { instagram: 'https://www.instagram.com/starlingottawa/', facebook: 'https://www.facebook.com/StarlingOttawa/' },
     tags: ['cocktails', 'jazz', 'live-music', 'speakeasy', 'quiet'],
   },
   {
@@ -1888,6 +1949,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Bar Ocelli / NYE Guide',
     sourceUrl: 'https://www.barocelli.com/',
     phone: '613-722-7108',
+    socials: { instagram: 'https://www.instagram.com/bar_ocelli/' },
     tags: ['cocktails', 'quiet', 'free', 'walk-in', 'byward'],
   },
   {
@@ -1915,6 +1977,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Chez Lucien / NYE Guide',
     sourceUrl: 'https://www.google.com/search?q=Chez+Lucien+Ottawa',
     phone: '613-241-3533',
+    socials: { instagram: 'https://www.instagram.com/chezlucienottawa/' },
     tags: ['burgers', 'bistro', 'pub', 'free', 'walk-in', 'solo-friendly'],
   },
   {
@@ -1942,6 +2005,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'The Brig Pub / NYE Guide',
     sourceUrl: 'https://thebrigpub.ca/',
     phone: '613-562-6666',
+    socials: { instagram: 'https://www.instagram.com/brigpubottawa/', facebook: 'https://www.facebook.com/thebrigpubottawa', x: 'https://x.com/brigpubottawa' },
     tags: ['pub', 'late-kitchen', 'free', 'walk-in', 'york-st'],
   },
   {
@@ -1967,8 +2031,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 1,
     standout: false,
     sourceName: 'Dominion Tavern / NYE Guide',
-    sourceUrl: 'https://www.google.com/search?q=Dominion+Tavern+Ottawa',
+    sourceUrl: 'https://www.domdivebar.com/',
     phone: null,
+    socials: { linktree: 'https://linktr.ee/dominiontavern' },
     tags: ['dive-bar', 'free', 'walk-in', 'budget', 'york-st'],
   },
   {
@@ -1996,6 +2061,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Level One Game Pub / NYE Guide',
     sourceUrl: 'https://levelonegamepub.com/',
     phone: '613-979-7529',
+    socials: { instagram: 'https://www.instagram.com/levelonegamepub/', facebook: 'https://www.facebook.com/LevelOneGamePub' },
     tags: ['board-games', 'video-games', 'activity', 'pub'],
   },
   {
@@ -2023,6 +2089,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Social Restaurant / NYE Guide',
     sourceUrl: 'https://www.social.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/social_ottawa/', facebook: 'https://www.facebook.com/SocialRestaurantOttawa' },
     tags: ['dinner', 'cocktails', 'champagne', 'sussex'],
   },
   {
@@ -2050,6 +2117,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Ember Ottawa / NYE Guide',
     sourceUrl: 'https://emberottawa.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/emberottawa/' },
     tags: ['dinner', 'new-venue', 'prix-fixe'],
   },
   {
@@ -2077,6 +2145,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Norca / Le Germain',
     sourceUrl: 'https://www.germainhotels.com/en/le-germain-hotel/ottawa/restaurants-and-bars/norca',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/legermainhotels/', facebook: 'https://www.facebook.com/legermainhotels' },
     tags: ['dinner', 'hotel', 'prix-fixe'],
   },
   {
@@ -2104,6 +2173,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Restaurant e18hteen / NYE Guide',
     sourceUrl: 'https://www.restaurant18.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/restaurante18hteen/', facebook: 'https://www.facebook.com/restaurante18hteen' },
     tags: ['dinner', 'steakhouse', 'fine-dining'],
   },
   {
@@ -2131,6 +2201,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Metropolitain Brasserie / NYE Guide',
     sourceUrl: 'https://www.metropolitainbrasserie.com/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/metropolitainbrasserie/' },
     tags: ['dinner', 'french', 'oysters', 'sussex'],
   },
   {
@@ -2158,6 +2229,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'The Senate Tavern / Eventbrite',
     sourceUrl: 'https://thesenate.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/senatetavern/', facebook: 'https://www.facebook.com/thesenatetavern' },
     tags: ['sports', 'pub', 'free', 'walk-in', 'crawl'],
   },
   {
@@ -2183,8 +2255,9 @@ window.OTTAWA_NYE_VENUES = [
     priciness: 2,
     standout: false,
     sourceName: 'Eventbrite / Countdown Crawl',
-    sourceUrl: 'https://www.eventbrite.ca/',
+    sourceUrl: 'https://www.pubwells.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/pubwells.sussex/' },
     tags: ['crawl', 'pub', 'byward'],
   },
   {
@@ -2212,6 +2285,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'National Gallery of Canada',
     sourceUrl: 'https://www.gallery.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/NatGalleryCan/', facebook: 'https://www.facebook.com/nationalgallerycanada', x: 'https://x.com/NatGalleryCan' },
     tags: ['museum', 'art', 'free', 'early', 'all-ages'],
   },
   {
@@ -2239,6 +2313,7 @@ window.OTTAWA_NYE_VENUES = [
     sourceName: 'Canadian Museum of History / NYE Guide',
     sourceUrl: 'https://www.historymuseum.ca/',
     phone: null,
+    socials: { instagram: 'https://www.instagram.com/canmushistory/', facebook: 'https://www.facebook.com/CanMusHistory', x: 'https://x.com/CanMusHistory' },
     tags: ['fireworks', 'outdoor', 'free', 'early', 'all-ages'],
   },
 ];

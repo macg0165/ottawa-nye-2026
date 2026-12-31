@@ -1017,17 +1017,88 @@ a.quick-fact:hover {
   font-size: 0.78rem;
 }
 
-/* Card Footer: Source Attribution */
+/* Card Footer: Source Attribution & Social Links */
 .card-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 9px;
+  border-top: 1px dashed var(--border-subtle);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.card-footer-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 8px;
-  border-top: 1px dashed var(--border-subtle);
-  font-size: 0.76rem;
-  color: var(--ink-muted);
+  gap: 6px 10px;
+}
+
+.card-socials {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.social-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.social-pill svg {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.social-pill:hover {
+  border-color: var(--bg-ink);
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.social-pill.social-instagram:hover {
+  border-color: #C13584;
+  color: #A02067;
+  background: #FDF2F8;
+}
+
+.social-pill.social-facebook:hover {
+  border-color: #1877F2;
+  color: #125EC2;
+  background: #EFF6FF;
+}
+
+.social-pill.social-tiktok:hover {
+  border-color: #111827;
+  color: #111827;
+  background: #F3F4F6;
+}
+
+.social-pill.social-x:hover {
+  border-color: #111827;
+  color: #111827;
+  background: #F3F4F6;
+}
+
+.social-pill.social-linktree:hover {
+  border-color: var(--corridor-lansdowne);
+  color: var(--corridor-lansdowne);
+  background: var(--corridor-lansdowne-bg);
 }
 
 .source-line {
